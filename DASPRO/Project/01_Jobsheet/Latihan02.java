@@ -5,5 +5,6 @@ public class Latihan02 {
 
         System.out.print("\nBelajar Java itu mudah!");
       //  System.out.print(s:"\nSemakin sering mencoba, semakin jago.");
+      
     }
 }
